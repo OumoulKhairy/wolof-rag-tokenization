@@ -1,0 +1,11 @@
+chroma_db/
+knowledge_base/*
+!knowledge_base/README.md
+results/*
+!results/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
